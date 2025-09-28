@@ -53,6 +53,7 @@
             android:layout_width="0dp"
             android:layout_height="match_parent"
             android:layout_weight="1"
+            android:onClick="random"
             android:text="random" />
 
         <Button
@@ -60,6 +61,7 @@
             android:layout_width="0dp"
             android:layout_height="match_parent"
             android:layout_weight="1"
+            android:onClick="solve"
             android:text="solve" />
     </LinearLayout>
 </LinearLayout>
