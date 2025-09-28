@@ -55,6 +55,7 @@ public class MainActivity extends AppCompatActivity {
         if (!(edA.getText().toString().matches("-?\\d+(\\.\\d+)?|\\.\\d+") && edB.getText().toString().matches("-?\\d+(\\.\\d+)?|\\.\\d+") && edC.getText().toString().matches("-?\\d+(\\.\\d+)?|\\.\\d+")))
         {
 
+
         }
         else
         {
